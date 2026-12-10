@@ -1,0 +1,214 @@
+{
+  "confirmed_bookings": [
+    {
+      "booking_id": 107,
+      "customer_name": "Test User 2",
+      "phone_number": "1234567890",
+      "turf_name": "Turf-B",
+      "date_str": "2026-11-21",
+      "start_hour": 8,
+      "duration_hours": 1,
+      "price": 700.0
+    },
+    {
+      "booking_id": 101,
+      "customer_name": "Rohan Sharma",
+      "phone_number": "9820011223",
+      "turf_name": "Turf-A",
+      "date_str": "2026-10-05",
+      "start_hour": 7,
+      "duration_hours": 2,
+      "price": 1400.0
+    },
+    {
+      "booking_id": 102,
+      "customer_name": "Amit Patel",
+      "phone_number": "9820022334",
+      "turf_name": "Turf-A",
+      "date_str": "2026-10-05",
+      "start_hour": 10,
+      "duration_hours": 1,
+      "price": 700.0
+    },
+    {
+      "booking_id": 103,
+      "customer_name": "Priya Nair",
+      "phone_number": "9820033445",
+      "turf_name": "Turf-B",
+      "date_str": "2026-10-05",
+      "start_hour": 8,
+      "duration_hours": 2,
+      "price": 1400.0
+    },
+    {
+      "booking_id": 104,
+      "customer_name": "Vikram Singh",
+      "phone_number": "9820044556",
+      "turf_name": "Turf-C",
+      "date_str": "2026-10-05",
+      "start_hour": 18,
+      "duration_hours": 2,
+      "price": 2800.0
+    },
+    {
+      "booking_id": 105,
+      "customer_name": "Zaid Khan",
+      "phone_number": "9820055667",
+      "turf_name": "Turf-A",
+      "date_str": "2026-10-05",
+      "start_hour": 19,
+      "duration_hours": 2,
+      "price": 1400.0
+    },
+    {
+      "booking_id": 106,
+      "customer_name": "Test User",
+      "phone_number": "1234567890",
+      "turf_name": "Turf-B",
+      "date_str": "2026-11-20",
+      "start_hour": 9,
+      "duration_hours": 1,
+      "price": 700.0
+    }
+  ],
+  "waitlist_entries": [
+    {
+      "customer_name": "Karan Mehra",
+      "phone_number": "9820066778",
+      "turf_name": "Turf-A",
+      "date_str": "2026-10-05",
+      "start_hour": 19,
+      "duration_hours": 1
+    },
+    {
+      "customer_name": "Siddharth Joshi",
+      "phone_number": "9820077889",
+      "turf_name": "Turf-C",
+      "date_str": "2026-10-05",
+      "start_hour": 18,
+      "duration_hours": 2
+    },
+    {
+      "customer_name": "Test User 1",
+      "phone_number": "1234567890",
+      "turf_name": "Turf-B",
+      "date_str": "2026-11-20",
+      "start_hour": 9,
+      "duration_hours": 1
+    }
+  ],
+  "optimizer_scenarios": {
+    "Turf-A_2026-10-05": [
+      {
+        "request_id": 201,
+        "customer_name": "FC Strikers",
+        "phone": "9811122233",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 6,
+        "duration_hours": 2,
+        "price": 1400.0
+      },
+      {
+        "request_id": 202,
+        "customer_name": "Morning Booters",
+        "phone": "9822233344",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 7,
+        "duration_hours": 2,
+        "price": 1400.0
+      },
+      {
+        "request_id": 203,
+        "customer_name": "Dynamo Youth",
+        "phone": "9833344455",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 8,
+        "duration_hours": 1,
+        "price": 700.0
+      },
+      {
+        "request_id": 204,
+        "customer_name": "Thunderbolts XI",
+        "phone": "9844455566",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 9,
+        "duration_hours": 2,
+        "price": 1400.0
+      },
+      {
+        "request_id": 205,
+        "customer_name": "Midday Warriors",
+        "phone": "9855566677",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 10,
+        "duration_hours": 3,
+        "price": 2100.0
+      },
+      {
+        "request_id": 206,
+        "customer_name": "Apex United",
+        "phone": "9866677788",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 11,
+        "duration_hours": 1,
+        "price": 700.0
+      },
+      {
+        "request_id": 207,
+        "customer_name": "Sunset Legends",
+        "phone": "9877788899",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 16,
+        "duration_hours": 2,
+        "price": 1400.0
+      },
+      {
+        "request_id": 208,
+        "customer_name": "Metro Footballers",
+        "phone": "9888899900",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 17,
+        "duration_hours": 2,
+        "price": 1400.0
+      },
+      {
+        "request_id": 209,
+        "customer_name": "Night Hawks FC",
+        "phone": "9899900011",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 19,
+        "duration_hours": 2,
+        "price": 1400.0
+      },
+      {
+        "request_id": 210,
+        "customer_name": "Prime Time Squad",
+        "phone": "9800011122",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 20,
+        "duration_hours": 2,
+        "price": 1400.0
+      },
+      {
+        "request_id": 211,
+        "customer_name": "Late Night Stars",
+        "phone": "9812345678",
+        "turf_name": "Turf-A",
+        "date_str": "2026-10-05",
+        "start_hour": 21,
+        "duration_hours": 2,
+        "price": 1400.0
+      }
+    ]
+  }
+}

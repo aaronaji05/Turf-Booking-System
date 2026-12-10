@@ -1,0 +1,29 @@
+{
+    "users": [
+        {
+            "name": "admin",
+            "email": "admin@turfbook.com",
+            "password": "admin"
+        },
+        {
+            "name": "Rohan Sharma",
+            "email": "rohan@gmail.com",
+            "password": "123456"
+        },
+        {
+            "name": "Test User",
+            "email": "test@gmail.com",
+            "password": "123456"
+        },
+        {
+            "name": "aaron",
+            "email": "aa@gmail.com",
+            "password": "123456"
+        },
+        {
+            "name": "Sample",
+            "email": "sample@gmail.com",
+            "password": "1234567890"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+# Compiled Java files
+*.class
+bin/
+out/
+target/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
